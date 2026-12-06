@@ -1,0 +1,963 @@
+{
+  "version": 1,
+  "weekLabel": "الأسبوع الثالث عشر — الفصل الدراسي الأول 2026–2027",
+  "weekStart": "2026-12-05",
+  "weekEnd": "2026-12-11",
+  "updated": "2026-12-06",
+  "sourceName": "جدول الوزارة المنشور للنماذج الاسترشادية — نقلاً عن موقع نذاكر",
+  "sourceUrl": "https://www.nezakr.net/edu/education-news/51055/",
+  "channels": [
+    {
+      "id": "m1",
+      "name": "مدرستنا 1",
+      "stage": "المرحلة الابتدائية",
+      "frequency": "12303",
+      "polarization": "أفقي (H)",
+      "symbolRate": "27500",
+      "fec": "5/6",
+      "frequencyNote": "",
+      "generalInfo": [
+        "تبدأ الحصص يومياً الساعة 8:00 صباحاً",
+        "الإعادة الأولى: من 1:30 ظهراً حتى 4:30 عصراً",
+        "الإعادة الثانية: من 7:00 مساءً حتى 10:00 ليلاً",
+        "الإعادة الثالثة: من 12:30 بعد منتصف الليل حتى 3:30 فجراً",
+        "يوم الجمعة: إعادة مجمعة لدروس الأسبوع"
+      ],
+      "grades": [
+        {
+          "id": "prim4",
+          "name": "الصف الرابع الابتدائي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "prim5",
+          "name": "الصف الخامس الابتدائي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "prim6",
+          "name": "الصف السادس الابتدائي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "مدرستنا 2",
+      "stage": "المرحلة الإعدادية",
+      "frequency": "11178",
+      "polarization": "رأسي (V)",
+      "symbolRate": "27500",
+      "fec": "5/6",
+      "frequencyNote": "",
+      "generalInfo": [
+        "تبدأ حصص المرحلة الإعدادية يومياً الساعة 9:00 صباحاً",
+        "حصص النماذج الاسترشادية للصف الثالث الإعدادي تُذاع يومياً الساعة 5:00 مساءً"
+      ],
+      "grades": [
+        {
+          "id": "prep1",
+          "name": "الصف الأول الإعدادي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "prep2",
+          "name": "الصف الثاني الإعدادي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "prep3",
+          "name": "الصف الثالث الإعدادي",
+          "note": "النماذج الاسترشادية — الأسبوع الثالث عشر (5 ديسمبر – 11 ديسمبر 2026)."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "name": "مدرستنا 3",
+      "stage": "المرحلة الثانوية",
+      "frequency": "12207",
+      "polarization": "رأسي (V)",
+      "symbolRate": "27500",
+      "fec": "5/6",
+      "frequencyNote": "تردد بديل متداول: 12206 — بعض المصادر (منها مقال للوزارة) تذكر 12206 أفقي.",
+      "generalInfo": [
+        "لم تعلن الوزارة بعد عن جدول النماذج الاسترشادية للثانوية العامة 2027 (حتى 28 نوفمبر 2026)",
+        "في العام الدراسي الماضي كانت حلول النماذج تُذاع الساعة 10:00 مساءً وتُعاد 12:00 ظهراً في اليوم التالي"
+      ],
+      "grades": [
+        {
+          "id": "sec1",
+          "name": "الصف الأول الثانوي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "sec2",
+          "name": "الصف الثاني الثانوي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا الصف حتى الآن."
+        },
+        {
+          "id": "sec3",
+          "name": "الصف الثالث الثانوي",
+          "note": "لم تعلن الوزارة بعد عن جدول النماذج الاسترشادية 2027 لهذا الصف."
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "التعليم الفني",
+      "stage": "قناة مصر التعليمية EDU1 — صناعي / زراعي / تجاري / فندقي",
+      "frequency": "11747",
+      "polarization": "رأسي (V)",
+      "symbolRate": "27500",
+      "fec": "5/6",
+      "frequencyNote": "تردد غير مؤكد — ترددات أخرى متداولة في بعض المصادر.",
+      "generalInfo": [
+        "لا يوجد جدول أسبوعي منشور للتعليم الفني حتى الآن"
+      ],
+      "grades": [
+        {
+          "id": "tech-ind",
+          "name": "التعليم الصناعي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا التخصص حتى الآن."
+        },
+        {
+          "id": "tech-agri",
+          "name": "التعليم الزراعي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا التخصص حتى الآن."
+        },
+        {
+          "id": "tech-com",
+          "name": "التعليم التجاري",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا التخصص حتى الآن."
+        },
+        {
+          "id": "tech-hotel",
+          "name": "التعليم الفندقي",
+          "note": "لا يوجد جدول أسبوعي مفصّل منشور لهذا التخصص حتى الآن."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "17:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "subject": "الرياضيات",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "subject": "اللغة العربية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-05",
+      "time": "23:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "00:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "00:30",
+      "subject": "الرياضيات",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "01:15",
+      "subject": "Math",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "subject": "اللغة العربية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "11:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "12:30",
+      "subject": "الرياضيات",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "13:15",
+      "subject": "Math",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "17:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "subject": "الرياضيات",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "23:00",
+      "subject": "اللغة العربية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-06",
+      "time": "23:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "00:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "00:30",
+      "subject": "الرياضيات",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "01:15",
+      "subject": "Math",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "11:00",
+      "subject": "اللغة العربية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "11:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "12:30",
+      "subject": "الرياضيات",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "13:15",
+      "subject": "Math",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 7,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "23:00",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-07",
+      "time": "23:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "00:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "00:30",
+      "subject": "العلوم",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "01:15",
+      "subject": "Science",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "11:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "12:30",
+      "subject": "العلوم",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "subject": "Science",
+      "episode": 7,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "17:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 8,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "23:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-08",
+      "time": "23:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "00:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "00:30",
+      "subject": "العلوم",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "01:15",
+      "subject": "Science",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "11:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "11:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "12:30",
+      "subject": "العلوم",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "13:15",
+      "subject": "Science",
+      "episode": 8,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "17:00",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "23:00",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-09",
+      "time": "23:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "00:30",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "01:15",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "11:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "12:30",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "13:15",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "17:00",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "17:45",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "18:30",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "19:15",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "23:00",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-10",
+      "time": "23:45",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "00:00",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "00:30",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "01:15",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "11:00",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "11:45",
+      "subject": "اللغة العربية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "12:30",
+      "subject": "اللغة الإنجليزية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "13:15",
+      "subject": "الرياضيات",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "17:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "17:45",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "18:30",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-11",
+      "time": "23:45",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "00:00",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "00:30",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "01:15",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "11:45",
+      "subject": "العلوم",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "12:30",
+      "subject": "Science",
+      "episode": 9,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "13:15",
+      "subject": "Math",
+      "episode": 9,
+      "kind": "replay"
+    }
+  ]
+}
