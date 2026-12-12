@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "weekLabel": "الأسبوع الثالث عشر — الفصل الدراسي الأول 2026–2027",
-  "weekStart": "2026-12-05",
-  "weekEnd": "2026-12-11",
-  "updated": "2026-12-06",
+  "weekLabel": "الأسبوع الرابع عشر — الفصل الدراسي الأول 2026–2027",
+  "weekStart": "2026-12-12",
+  "weekEnd": "2026-12-18",
+  "updated": "2026-12-12",
   "sourceName": "جدول الوزارة المنشور للنماذج الاسترشادية — نقلاً عن موقع نذاكر",
   "sourceUrl": "https://www.nezakr.net/edu/education-news/51055/",
   "channels": [
@@ -51,8 +51,8 @@
       "fec": "5/6",
       "frequencyNote": "",
       "generalInfo": [
-        "تبدأ حصص المرحلة الإعدادية يومياً الساعة 9:00 صباحاً",
-        "حصص النماذج الاسترشادية للصف الثالث الإعدادي تُذاع يومياً الساعة 5:00 مساءً"
+        "نماذج الصف الثالث الإعدادي — الأسبوع الرابع عشر: مواد نهارية تبدأ 10:30 صباحاً",
+        "المواد الأساسية تُذاع من 5:00 مساءً وإعادتها من 5:00 فجر اليوم التالي"
       ],
       "grades": [
         {
@@ -68,7 +68,7 @@
         {
           "id": "prep3",
           "name": "الصف الثالث الإعدادي",
-          "note": "النماذج الاسترشادية — الأسبوع الثالث عشر (5 ديسمبر – 11 ديسمبر 2026)."
+          "note": "النماذج الاسترشادية — الأسبوع الرابع عشر (12 ديسمبر – 18 ديسمبر 2026)."
         }
       ]
     },
@@ -143,820 +143,1423 @@
     {
       "channel": "m2",
       "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "subject": "اللغة العربية",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "17:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "subject": "الرياضيات",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "19:15",
-      "subject": "Math",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "subject": "اللغة العربية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-05",
-      "time": "23:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "00:00",
-      "subject": "اللغة الإنجليزية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "00:30",
-      "subject": "الرياضيات",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "01:15",
-      "subject": "Math",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "subject": "اللغة العربية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "11:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "subject": "الرياضيات",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "13:15",
-      "subject": "Math",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "subject": "اللغة العربية",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "17:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "18:30",
-      "subject": "الرياضيات",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "19:15",
-      "subject": "Math",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "23:00",
-      "subject": "اللغة العربية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-06",
-      "time": "23:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "00:00",
-      "subject": "اللغة الإنجليزية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "00:30",
-      "subject": "الرياضيات",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "01:15",
-      "subject": "Math",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "11:00",
-      "subject": "اللغة العربية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "11:45",
-      "subject": "اللغة الإنجليزية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "12:30",
-      "subject": "الرياضيات",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "13:15",
-      "subject": "Math",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "17:00",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "17:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "18:30",
-      "subject": "العلوم",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "19:15",
-      "subject": "Science",
-      "episode": 7,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "23:00",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-07",
-      "time": "23:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "00:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "00:30",
-      "subject": "العلوم",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "01:15",
-      "subject": "Science",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "11:00",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "11:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "12:30",
-      "subject": "العلوم",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "13:15",
-      "subject": "Science",
-      "episode": 7,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "17:00",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "17:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "18:30",
-      "subject": "العلوم",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "19:15",
-      "subject": "Science",
-      "episode": 8,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "23:00",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-08",
-      "time": "23:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "00:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "00:30",
-      "subject": "العلوم",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "01:15",
-      "subject": "Science",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "11:00",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "11:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "12:30",
-      "subject": "العلوم",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "13:15",
-      "subject": "Science",
-      "episode": 8,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "17:00",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "17:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "18:30",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "19:15",
-      "subject": "Science",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "23:00",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-09",
-      "time": "23:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "00:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "00:30",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "01:15",
-      "subject": "Science",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "11:00",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "11:45",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "12:30",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "13:15",
-      "subject": "Science",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "17:00",
-      "subject": "Math",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "17:45",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "19:15",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "23:00",
-      "subject": "Math",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-10",
-      "time": "23:45",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "00:00",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "00:30",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "01:15",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "11:00",
-      "subject": "Math",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "11:45",
-      "subject": "اللغة العربية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "12:30",
-      "subject": "اللغة الإنجليزية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "13:15",
-      "subject": "الرياضيات",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "17:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "17:45",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "18:30",
-      "subject": "Science",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "19:15",
-      "subject": "Math",
-      "episode": 9,
-      "kind": "live"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-11",
-      "time": "23:45",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
       "date": "2026-12-12",
-      "time": "00:00",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-12",
-      "time": "00:30",
-      "subject": "Science",
-      "episode": 9,
-      "kind": "replay"
-    },
-    {
-      "channel": "m2",
-      "grade": "prep3",
-      "date": "2026-12-12",
-      "time": "01:15",
-      "subject": "Math",
-      "episode": 9,
-      "kind": "replay"
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 1,
+      "kind": "live"
     },
     {
       "channel": "m2",
       "grade": "prep3",
       "date": "2026-12-12",
       "time": "11:00",
-      "subject": "الدراسات الاجتماعية",
-      "episode": 9,
-      "kind": "replay"
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 1,
+      "kind": "live"
     },
     {
       "channel": "m2",
       "grade": "prep3",
       "date": "2026-12-12",
-      "time": "11:45",
-      "subject": "العلوم",
-      "episode": 9,
-      "kind": "replay"
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 1,
+      "kind": "live"
     },
     {
       "channel": "m2",
       "grade": "prep3",
       "date": "2026-12-12",
       "time": "12:30",
-      "subject": "Science",
-      "episode": 9,
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "13:30",
+      "subject": "اللغة الفرنسية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "17:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "subject": "الرياضيات",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 1,
       "kind": "replay"
     },
     {
       "channel": "m2",
       "grade": "prep3",
       "date": "2026-12-12",
-      "time": "13:15",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-12",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "01:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "01:30",
+      "subject": "اللغة الفرنسية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "05:00",
+      "subject": "اللغة العربية",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "05:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "06:30",
+      "subject": "الرياضيات",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "07:15",
       "subject": "Math",
-      "episode": 9,
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "13:30",
+      "subject": "اللغة الفرنسية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "17:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "18:30",
+      "subject": "الرياضيات",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-13",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "01:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "01:30",
+      "subject": "اللغة الفرنسية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "05:00",
+      "subject": "اللغة العربية",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "05:45",
+      "subject": "اللغة الإنجليزية",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "06:30",
+      "subject": "الرياضيات",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "07:15",
+      "subject": "Math",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "13:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 3,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "13:30",
+      "subject": "العلوم بالفرنسية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "17:00",
+      "subject": "اللغة العربية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 10,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-14",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "01:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 3,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "01:30",
+      "subject": "العلوم بالفرنسية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "05:00",
+      "subject": "اللغة العربية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "05:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "06:30",
+      "subject": "العلوم",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "07:15",
+      "subject": "Science",
+      "episode": 10,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "13:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "subject": "العلوم بالفرنسية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 11,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-15",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "01:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "01:30",
+      "subject": "العلوم بالفرنسية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "05:00",
+      "subject": "اللغة الإنجليزية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "05:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "06:30",
+      "subject": "العلوم",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "07:15",
+      "subject": "Science",
+      "episode": 11,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "13:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "subject": "الرياضيات بالفرنسية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "subject": "الرياضيات",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "17:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "18:30",
+      "subject": "العلوم",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "19:15",
+      "subject": "Science",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-16",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "01:00",
+      "subject": "اللغة العربية (الدمج)",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "01:30",
+      "subject": "الرياضيات بالفرنسية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "05:00",
+      "subject": "الرياضيات",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "05:45",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "06:30",
+      "subject": "العلوم",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "07:15",
+      "subject": "Science",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 4,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "13:00",
+      "subject": "الدراسات الاجتماعية (الدمج)",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "subject": "الرياضيات بالفرنسية",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "subject": "اللغة الألمانية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "subject": "Math",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "17:45",
+      "subject": "اللغة العربية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "18:30",
+      "subject": "اللغة الإنجليزية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "19:15",
+      "subject": "الرياضيات",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-17",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 4,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "01:00",
+      "subject": "الدراسات الاجتماعية (الدمج)",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "01:30",
+      "subject": "الرياضيات بالفرنسية",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "02:00",
+      "subject": "اللغة الألمانية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "05:00",
+      "subject": "Math",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "05:45",
+      "subject": "اللغة العربية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "06:30",
+      "subject": "اللغة الإنجليزية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "07:15",
+      "subject": "الرياضيات",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "11:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "11:30",
+      "subject": "التربية الفنية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "12:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "12:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 5,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "13:00",
+      "subject": "الدراسات الاجتماعية (الدمج)",
+      "episode": 2,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالفرنسية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "subject": "العلوم بالألمانية",
+      "episode": 1,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "17:45",
+      "subject": "العلوم",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "subject": "Science",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "19:15",
+      "subject": "Math",
+      "episode": 12,
+      "kind": "live"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "22:30",
+      "subject": "التربية الدينية المسيحية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "subject": "التربية الدينية الإسلامية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-18",
+      "time": "23:30",
+      "subject": "التربية الفنية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "00:00",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "00:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالإنجليزية",
+      "episode": 5,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "01:00",
+      "subject": "الدراسات الاجتماعية (الدمج)",
+      "episode": 2,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "01:30",
+      "subject": "الكمبيوتر وتكنولوجيا المعلومات بالفرنسية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "02:00",
+      "subject": "العلوم بالألمانية",
+      "episode": 1,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "05:00",
+      "subject": "الدراسات الاجتماعية",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "05:45",
+      "subject": "العلوم",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "06:30",
+      "subject": "Science",
+      "episode": 12,
+      "kind": "replay"
+    },
+    {
+      "channel": "m2",
+      "grade": "prep3",
+      "date": "2026-12-19",
+      "time": "07:15",
+      "subject": "Math",
+      "episode": 12,
       "kind": "replay"
     }
   ]
